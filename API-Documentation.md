@@ -4,7 +4,7 @@ This page serves as a reference to every part of the (server)^2 Modification API
   
   
 ## Functions
-<>  
+  `SSCore.say(_string_ **text**, _int_ **to-CN**, _int_ _exclude-CN_`
   
 ## Booleans
 <>  
