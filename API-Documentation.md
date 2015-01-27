@@ -26,7 +26,7 @@ This page serves as a reference to every part of the (server)^2 Modification API
 > Runs a (server)^2 Module. `unload` determines whether or not to run the Module in unload mode.  
 > `return_boolean` determines whether or not the function will return true if it succeeds.  
 
-* SSCore.printChat(_string_ **text**, _int_ **CN*, _string_ **chat_prefix**, _boolean_ **is_team**, _boolean_ **is_me**)  
+* SSCore.printChat(_string_ **text**, _int_ **CN**, _string_ **chat_prefix**, _boolean_ **is_team**, _boolean_ **is_me**)  
 > Prints pre-processed chat to the server chat.  
   
 ## Settable
