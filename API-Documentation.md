@@ -36,7 +36,6 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * _boolean_ **SSCore.chatEcho** `= true`  
 * _boolean_ **SSCore.colouredChat** `= true`  
 * _boolean_ **SSCore.useAdminSystem** `= false`  
-* _boolean_ **SSCore.useMuteSystem** `= false`  
 * _boolean_ **SSCore.useChatFilter** `= false`  
 * _string_ **SSCore.serverColours.primary** `= "\f4"`  
 * _string_ **SSCore.serverColours.secondary** `= "\f3"`  
@@ -44,9 +43,10 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * _string_ **SSCore.serverColours.chatTeam** `= "\f1"`  
   
 ## Constants
-* SSCore.baseversionCore = "**9**"  
-* SSCore.baseversionAPI = "**1**"  
-* SSCore.versionCore = "**9.0.0**"  
-* SSCore.versionAPI = "**1.0**"  
+* SSCore.baseversionCore = `"verion of the Core"`  
+* SSCore.baseversionAPI = `"version of the Core API"`  
+* SSCore.versionCore = `"full version of the Core"`  
+* SSCore.versionAPI = `"full version of the Core API"`  
+* unix = `true` or `false` (Depends on system)  
 * blank = ""  
 * space = " "  
