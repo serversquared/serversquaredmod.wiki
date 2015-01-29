@@ -68,6 +68,8 @@ For example, your Module could include the following code:
         end
     }
   
+Note that the function should be anonymous.  
+  
 **IT IS HIGHLY RECOMMENDED THAT YOU INCLUDE THE FOLLOWING CODE IN YOUR onModuleUnload() IF YOU EXTEND A HANDLER**  
 `handlername.yourextensionname = nil`  
 Or, in the case of the example above:  
