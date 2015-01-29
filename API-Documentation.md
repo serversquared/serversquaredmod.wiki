@@ -51,6 +51,40 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * blank = ""  
 * space = " "  
   
+## Adding Commands  
+To add commands to the global command table, add the following code to your Module:  
+  
+    addCommands = {
+        ["!newCommandName"] = {
+            function (CN, args)
+                yourfunctionhere()
+            end
+        }
+    }
+  
+If you want to add more than one command, simply add a comma after the closing bracket of the last command, and add a blank line before the next command.  
+For example, your code could look like this:  
+  
+    addCommands = {
+        ["!stop"] = {
+            function (CN, args)
+                if not SSCore.requirePerms(4, CN) then return end
+                    SSCore.log("Shutting down the server (Sent from player: " .. getname(CN) .. ")...", 21, "The Potato Mod")
+                    os.exit()
+                end
+        },
+    
+        ["!potato"] = {
+            function (CN, args)
+                if not SSCore.requirePerms(4, CN) then return end
+                    SSCore.say("no potato for you :(", CN)
+                end
+        }
+    }
+  
+Note that functions should be anonymous, and are **always** called with the arguments (_int_ **CN**, _table_ **args**).  
+New commands **MUST** be in the global table newCommands, and will automatically get added or removed, depending on how !loadModule is called (in `load` or `unload` mode).  
+  
 ## Handlers  
 **To extend a handler, use the following code in your Module:**  
   
