@@ -50,3 +50,88 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * unix = `true` or `false` (Depends on system)  
 * blank = ""  
 * space = " "  
+  
+## Handlers  
+**To extend a handler, use the following code in your Module:**  
+  
+    handlername.yourextensionname = {  
+    function (your, arguments, go, here)
+        yourfunctionhere()
+    end
+    }
+  
+For example, your Module could include the following code:  
+  
+    handlerPlayerConnect.connectmessage = {
+        function (CN)
+            SSCore.say(getname(CN) .. " connected! Welcome!")
+        end
+    }
+  
+**IT IS HIGHLY RECOMMENDED THAT YOU INCLUDE THE FOLLOWING CODE IN YOUR onModuleUnload() IF YOU EXTEND A HANDLER**  
+`handlername.yourextensionname = nil`  
+Or, in the case of the example above:  
+`handlerPlayerConnect.connectmessage = nil`  
+  
+  
+### List of extendible Handlers:  
+handlerPlayerSpawn `= {}`  
+handlerPlayerConnect `= {}`  
+handlerPlayerDisconnect `= {}`  
+handlerPlayerDamage `= {}`  
+handlerPlayerDeath `= {}`  
+handlerArenaWin `= {}`  
+handlerMapChange `= {}`  
+handlerMapEnd `= {}`  
+handlerPlayerTeamChange `= {}`  
+handlerPlayerItemPickup `= {}`  
+handlerExtension `= {}`  
+handlerPlayerCallVote `= {}`  
+handlerPlayerShoot `= {}`  
+handlerFlagAction `= {}`  
+handlerLuaNotice `= {}`  
+handlerBlRead `= {}`  
+handlerPasswordsRead `= {}`  
+handlerMaprotRead `= {}`  
+handlerPlayerRoleChange `= {}`  
+handlerPlayerRoleChangeTry `= {}`  
+handlerPlayerNameChange `= {}`  
+handlerPlayerWeaponChange `= {}`  
+handlerItemRespawn `= {}`  
+handlerItemSpawn `= {}`  
+handlerPlayerSayText `= {}`  
+handlerPlayerSayVoice `= {}`  
+handlerPlayerWeaponReload `= {}`  
+handlerVoteEnd `= {}`  
+handlerPlayerSpawnClientSide `= {}`  
+handlerPlayerSwitchSpectCn `= {}`  
+handlerPlayerSuicide `= {}`  
+handlerPlayerVote `= {}`  
+handlerPlayerSendMap `= {}`  
+handlerPlayerDeathAfter `= {}`  
+handlerPlayerSpawnAfter `= {}`  
+handlerPlayerDamageAfter `= {}`  
+handlerPlayerTeamChangeAfter `= {}`  
+handlerPlayerItemPickupAfter `= {}`  
+handlerPlayerSayTextAfter `= {}`  
+handlerPlayerRoleChangeAfter `= {}`  
+handlerItemRespawnAfter `= {}`  
+handlerItemSpawnAfter `= {}`  
+handlerPlayerSayVoiceAfter `= {}`  
+handlerVoteEndAfter `= {}`  
+handlerPlayerSendMapAfter `= {}`  
+handlerWhois `= {}`  
+handlerWhoisAfter `= {}`  
+handlerPlayerDisconnectAfter `= {}`  
+handlerPlayerShootAfter `= {}`  
+handlerMasterServerUpdate `= {}`  
+handlerMasterServerCommand `= {}`  
+handlerMasterServerCommandAfter `= {}`  
+handlerPlayerBanThresholdReach `= {}`  
+handlerPlayerKickThresholdReach `= {}`  
+handlerConfigReread `= {}`  
+handlerConfigRereadAfter `= {}`  
+handlerPlayerRemoveMapAfter `= {}`  
+handlerPlayerPreconnect `= {}`  
+handlerPlayerSwitchEditing `= {}`  
+handlerPlayerRemoveMap `= {}`  
