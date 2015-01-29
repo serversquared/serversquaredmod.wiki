@@ -43,10 +43,10 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * _string_ **SSCore.serverColours.chatTeam** `= "\f1"`  
   
 ## Constants
-* SSCore.baseversionCore = `"verion of the Core"`  
-* SSCore.baseversionAPI = `"version of the Core API"`  
-* SSCore.versionCore = `"full version of the Core"`  
-* SSCore.versionAPI = `"full version of the Core API"`  
+* SSCore.baseversionCore = _string_ **version of the Core**  
+* SSCore.baseversionAPI = _string_ **version of the Core API**  
+* SSCore.versionCore = **full version number of the Core**  
+* SSCore.versionAPI = **full version number of the Core API**  
 * unix = `true` or `false` (Depends on system)  
 * blank = ""  
 * space = " "  
