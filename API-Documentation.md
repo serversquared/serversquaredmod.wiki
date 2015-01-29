@@ -43,13 +43,13 @@ This page serves as a reference to every part of the (server)^2 Modification API
 * _string_ **SSCore.serverColours.chatTeam** `= "\f1"`  
   
 ## Constants
-* SSCore.baseversionCore = _string_ **version of the Core**  
-* SSCore.baseversionAPI = _string_ **version of the Core API**  
-* SSCore.versionCore = **full version number of the Core**  
-* SSCore.versionAPI = **full version number of the Core API**  
-* unix = `true` or `false` (Depends on system)  
-* blank = ""  
-* space = " "  
+* _string_ `SSCore.baseversionCore` = **version of the Core**  
+* _string_ `SSCore.baseversionAPI` = **version of the Core API**  
+* _string_ `SSCore.versionCore` = **full version number of the Core**  
+* _string_ `SSCore.versionAPI` = **full version number of the Core API**  
+* _boolean_ `unix` = **true** or **false** (Depends on system)  
+* _string_ `blank` = **""**  
+* _string_ `space` = **" "**  
   
 ## Adding Commands  
 To add commands to the global command table, add the following code to your Module:  
