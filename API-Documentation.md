@@ -1,6 +1,7 @@
 # (server)^2 Modification API  
   
 This page serves as a reference to every part of the (server)^2 Modification API.  
+**THIS WIKI IS NOT YET COMPLETED OR UP-TO-DATE. EXPECT A COMPLETE WIKI BY THE FULL v9.0.0 RELEASE OF (server)^2 Modification**  
   
   
 ## Functions
