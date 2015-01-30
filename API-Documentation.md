@@ -90,9 +90,9 @@ New commands **MUST** be in the global table newCommands, and will automatically
 **To extend a handler, use the following code in your Module:**  
   
     handlername.yourextensionname = {  
-    function (your, arguments, go, here)
-        yourfunctionhere()
-    end
+        function (your, arguments, go, here)
+            yourfunctionhere()
+        end
     }
   
 For example, your Module could include the following code:  
